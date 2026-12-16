@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UI Kit - Rescates y adopciones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <h1>🐾 UI Kit: Rescate y adopción animal</h1>
+      <p>Componentes reutilizables hechos con CSS3 puro.</p>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section aria-labelledby="t-botones">
+      <h2 id="t-botones">Botones</h2>
+      <div class="grupo">
+        <button type="button" class="btn btn-primario">Adoptar</button>
+        <button type="button" class="btn btn-secundario">Ver detalles</button>
+        <button type="button" class="btn btn-peligro">Eliminar reporte</button>
+        <button type="button" class="btn btn-primario" disabled>No disponible</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-form">
+      <h2 id="t-form">Formularios</h2>
+      <form class="formulario">
+        <div class="campo">
+          <label for="nombre">Nombre del rescatista</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Zambrano">
+        </div>
+        <div class="campo">
+          <label for="especie">Especie</label>
+          <select id="especie" name="especie">
+            <option value="">Seleccione una opción</option>
+            <option>Perro</option>
+            <option>Gato</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <button type="button" class="btn btn-primario">Registrar rescate</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="t-tarjetas">
+      <h2 id="t-tarjetas">Tarjetas de animales</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <div class="tarjeta-icono" aria-hidden="true">🐶</div>
+          <h3>Max</h3>
+          <p>Perro mestizo, 2 años. Herido en una pata.</p>
+          <p><span class="badge badge-alta">Urgencia alta</span></p>
+          <button type="button" class="btn btn-primario">Ayudar</button>
+        </article>
+        <article class="tarjeta">
+          <div class="tarjeta-icono" aria-hidden="true">🐱</div>
+          <h3>Luna</h3>
+          <p>Gata, 1 año. Necesita vacunas.</p>
+          <p><span class="badge badge-media">Urgencia media</span></p>
+          <button type="button" class="btn btn-primario">Ayudar</button>
+        </article>
+        <article class="tarjeta">
+          <div class="tarjeta-icono" aria-hidden="true">🐰</div>
+          <h3>Copito</h3>
+          <p>Conejo, 8 meses. Sano y esterilizado.</p>
+          <p><span class="badge badge-baja">Urgencia baja</span></p>
+          <button type="button" class="btn btn-secundario">Adoptar</button>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-alertas">
+      <h2 id="t-alertas">Alertas y estados</h2>
+      <div class="grupo">
+        <span class="badge badge-alta">Alta</span>
+        <span class="badge badge-media">Media</span>
+        <span class="badge badge-baja">Baja</span>
+        <span class="badge badge-estado">En adopción</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
